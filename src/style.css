@@ -1,0 +1,11 @@
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  overflow-x: hidden;
+}
