@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: transparent; }
+body { user-select: none; -webkit-user-select: none; }
+#pet { position: absolute; inset: 0; cursor: grab; -webkit-app-region: no-drag; }
+#pet.dragging { cursor: grabbing; }
+#sprite-window { position: absolute; left: 12px; top: 14px; width: 64px; height: 64px; overflow: hidden; filter: drop-shadow(0 3px 3px rgb(62 38 22 / 25%)); }
+#sprite { display: block; width: 512px; height: 64px; max-width: none; transform: translateX(0); }
+#hint { position: absolute; left: 22px; bottom: 0; padding: 2px 8px 3px; border: 1px solid #f3d6c0; border-radius: 999px; background: #fffaf5; box-shadow: 0 2px 7px rgb(62 38 22 / 17%); color: #70432b; font: 600 10px/1.15 system-ui, sans-serif; }
+#bubble { position: absolute; z-index: 2; left: 1px; top: 0; max-width: 86px; padding: 4px 7px; border-radius: 9px 9px 9px 2px; background: #fffaf5; box-shadow: 0 2px 7px rgb(62 38 22 / 17%); color: #70432b; font: 600 10px/1.2 system-ui, sans-serif; white-space: nowrap; opacity: 0; transform: translateY(4px); transition: opacity .18s ease, transform .18s ease; pointer-events: none; }
+#bubble.visible { opacity: 1; transform: translateY(0); }
